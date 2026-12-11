@@ -4,13 +4,13 @@
 [![React](https://img.shields.io/badge/React-19-149eca?logo=react&logoColor=white)](https://react.dev/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-7-3178c6?logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 [![Vite](https://img.shields.io/badge/Vite-8-646cff?logo=vite&logoColor=white)](https://vite.dev/)
-[![Course Project](https://img.shields.io/badge/Course-CSE--204%20Operating%20Systems%20Lab-0f766e)](https://diu.ac/)
+![Course Project](https://img.shields.io/badge/Course-CSE--204%20Operating%20Systems%20Lab-0f766e)
 
 An interactive, bilingual learning tool for understanding Banker's Algorithm, deadlock avoidance, resource requests, deadlock detection, and recovery.
 
 - **🌐 Live Demo:** [raiyanibnekamal.github.io/bankers-algorithm-visualizer](https://raiyanibnekamal.github.io/bankers-algorithm-visualizer/)
 - **⚡ Tech Stack:** React 19, TypeScript, Vite, Tailwind CSS 4, and Lucide React.
-- **📚 Course Project:** CSE-204 Operating Systems Lab, Dhaka International University.
+- **📚 Course Project:** CSE-204 Operating Systems Lab, University of Frontier Technology, Bangladesh.
 - **🌏 Languages:** English and বাংলা.
 
 ---
@@ -136,6 +136,6 @@ GitHub Actions builds the application and publishes it to GitHub Pages whenever 
 
 ## 👤 Author
 
-**MD Raiyan Ibne Kamal** · [GitHub](https://github.com/raiyanibnekamal)
+**MD RAIYAN IBNE KAMAL** · [GitHub](https://github.com/raiyanibnekamal)
 
-Dhaka International University · CSE-204 Operating Systems Lab
+University of Frontier Technology, Bangladesh · CSE-204 Operating Systems Lab

@@ -2344,7 +2344,7 @@ export default function App() {
           <button type="button" onClick={() => window.print()} className="rounded-lg bg-slate-900 px-3 py-2 text-xs font-bold text-white">{t('Print / PDF', 'প্রিন্ট / PDF')}</button>
         </div>
       </main>
-      <footer className="border-t border-slate-200 bg-white py-4 text-center text-xs text-slate-500">Dhaka International University · CSE-204 Operating Systems Lab</footer>
+      <footer className="border-t border-slate-200 bg-white py-4 text-center text-xs text-slate-500">University of Frontier Technology, Bangladesh · CSE-204 Operating Systems Lab</footer>
     </div>
   );
 }
